@@ -13,7 +13,7 @@ CREATE TABLE Sessoes(
 );
 
 INSERT INTO Filmes (IdFilme, Titulo, Genero, Ano) VALUES 
-(111, 'Monica', 'animação', 2015),
+(111, 'Monica', 'animaÃ§Ã£o', 2015),
 (222, 'A Mumia', 'terror', 1987),
 (333, 'Titanic', 'drama', 1999),
 (444, 'Wicked', 'fantasia', 2024),
@@ -27,7 +27,7 @@ INSERT INTO Sessoes (IdSessao, IdFilme, DataDia, Hora) VALUES
 (5555, 555, '2025-08-22', '20:00');
 
 
-SELECT * FROM Filmes WHERE Genero = 'Ação';
+SELECT * FROM Filmes WHERE Genero = 'terror';
 SELECT s.*
 FROM Sessoes s
 JOIN Filmes f ON s.IdFilme = f.IdFilme
@@ -39,3 +39,4 @@ GROUP BY f.Titulo;
 SELECT f.Titulo, s.DataDia
 FROM Filmes f
 JOIN Sessoes s ON f.IdFilme = s.IdFilme;
+
