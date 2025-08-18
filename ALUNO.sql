@@ -35,7 +35,7 @@ FROM Alunos a
 JOIN Notas n ON a.IdAluno = n.IdAluno
 GROUP BY a.Nome
 HAVING AVG(n.Nota) > 7;
-SELECT Nome FROM Alunos
-WHERE IdAluno NOT IN (SELECT IdAluno FROM Notas);
+
+
 
 
