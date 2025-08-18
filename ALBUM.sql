@@ -28,10 +28,6 @@ INSERT INTO Musicas (IdMusica, IdAlbum, Titulo, DuracaoSegundos) VALUES
 SELECT Titulo
 FROM Musicas
 WHERE IdAlbum = 1;
-SELECT a.Artista, COUNT(m.IdMusica) AS TotalMusicas
-FROM Albuns a
-JOIN Musicas m ON a.IdAlbum = m.IdAlbum
-GROUP BY a.Artista;
 SELECT TOP 1 a.Nome, SUM(m.DuracaoSegundos) AS DuracaoTotal
 FROM Albuns a
 JOIN Musicas m ON a.IdAlbum = m.IdAlbum
@@ -40,4 +36,5 @@ ORDER BY DuracaoTotal DESC;
 SELECT Titulo, DuracaoSegundos
 FROM Musicas
 WHERE DuracaoSegundos > 300;
+
 
