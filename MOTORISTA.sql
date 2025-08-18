@@ -19,9 +19,9 @@ INSERT INTO Motoristas (IdMotorista, Nome, CNH) VALUES
 (3, 'fernanda', '5554443332');
 
 INSERT INTO Viagens (IdViagem, IdMotorista, Origem, Destino, Data, DistanciaKm) VALUES
-(101, 1, 'São Paulo', 'Rio de Janeiro', '2025-01-10', 430.5),
-(102, 1, 'Rio de Janeiro', 'Belo Horizonte', '2025-02-05', 440.0),
-(103, 2, 'Curitiba', 'São Paulo', '2025-03-12', 408.3);
+(101, 1, 'SÃ£o Paulo', 'Rio de Janeiro', '2025-01-10', 430.5),
+(102, 2, 'Rio de Janeiro', 'Belo Horizonte', '2025-02-05', 440.0),
+(103, 3, 'Curitiba', 'SÃ£o Paulo', '2025-03-12', 408.3);
 
 
 SELECT v.*
@@ -35,6 +35,3 @@ GROUP BY m.Nome;
 SELECT *
 FROM Viagens
 WHERE DistanciaKm > 500;
-SELECT Nome
-FROM Motoristas
-WHERE IdMotorista NOT IN (SELECT IdMotorista FROM Viagens);
